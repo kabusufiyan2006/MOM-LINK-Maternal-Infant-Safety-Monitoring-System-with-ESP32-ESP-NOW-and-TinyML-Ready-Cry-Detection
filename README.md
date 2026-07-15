@@ -132,8 +132,7 @@ The project architecture remains compatible with future integration of the origi
 
 This project was developed as a hardware-based IoT solution for maternal–infant safety monitoring.
 
-> **Project presentation/demo link:**
-> **Not available in this conversation.**
+> **https://www.linkedin.com/posts/abu-sufiyan-k-3419a1328_idcnexus-hackathonexperience-iot-activity-7428067985229000704-XuPX?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFK6XqEB5FC1LAbWbZURtxTmLcfmIWD-DSo**
 
 ---
 
